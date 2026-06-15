@@ -1,0 +1,1135 @@
+{
+  "title": "Dutch A1/A2 Course — 12 Weeks, 24 Lessons",
+  "sessions_per_week": 2,
+  "minutes_per_session": 25,
+  "lessons": [
+    {
+      "id": 1,
+      "week": 1,
+      "title": "Greetings & Introductions",
+      "topics": ["Basic greetings", "Saying your name", "Asking how someone is"],
+      "vocabulary": {
+        "Hallo": "Hello",
+        "Goedemorgen": "Good morning",
+        "Goedemiddag": "Good afternoon",
+        "Goedenavond": "Good evening",
+        "Goedenacht": "Good night",
+        "Tot ziens": "Goodbye",
+        "Dag": "Bye / Day",
+        "Ik heet ...": "My name is ...",
+        "Ik ben ...": "I am ...",
+        "Hoe heet jij?": "What is your name?",
+        "Hoe gaat het?": "How are you?",
+        "Goed, dank je": "Good, thank you",
+        "Prima": "Great",
+        "Niet zo goed": "Not so good"
+      },
+      "grammar": {
+        "point": "Ik ben vs Ik heet",
+        "explanation": "'Ik ben' (I am) is used for identity broadly. 'Ik heet' (I am called) is specifically for names.",
+        "examples": ["Ik ben Ata. (I am Ata.)", "Ik heet Ata. (My name is Ata.)", "Ik ben Nederlands. (I am Dutch.)"]
+      },
+      "dialogue": {
+        "title": "Eerste ontmoeting (First meeting)",
+        "lines": [
+          {"speaker": "A", "dutch": "Hallo! Ik ben Emma. Hoe heet jij?", "english": "Hello! I am Emma. What is your name?"},
+          {"speaker": "B", "dutch": "Hallo Emma! Ik heet Ata. Hoe gaat het?", "english": "Hello Emma! My name is Ata. How are you?"},
+          {"speaker": "A", "dutch": "Goed, dank je! En met jou?", "english": "Good, thank you! And you?"},
+          {"speaker": "B", "dutch": "Prima, dank je!", "english": "Great, thank you!"}
+        ]
+      },
+      "exercises": [
+        "Translate: 'Good morning, my name is [your name]'",
+        "How do you say goodbye informally in Dutch?",
+        "Fill in: ___ gaat het? — Goed, ___ je!"
+      ],
+      "exercise_answers": [
+        "Goedemorgen, ik heet [your name]",
+        "Dag or Tot ziens",
+        "Hoe gaat het? — Goed, dank je!"
+      ]
+    },
+    {
+      "id": 2,
+      "week": 1,
+      "title": "Numbers & Days of the Week",
+      "topics": ["Numbers 1–20", "Days of the week", "Asking the date"],
+      "vocabulary": {
+        "nul": "0", "één": "1", "twee": "2", "drie": "3", "vier": "4",
+        "vijf": "5", "zes": "6", "zeven": "7", "acht": "8", "negen": "9",
+        "tien": "10", "elf": "11", "twaalf": "12", "dertien": "13",
+        "veertien": "14", "vijftien": "15", "zestien": "16", "zeventien": "17",
+        "achttien": "18", "negentien": "19", "twintig": "20",
+        "maandag": "Monday", "dinsdag": "Tuesday", "woensdag": "Wednesday",
+        "donderdag": "Thursday", "vrijdag": "Friday", "zaterdag": "Saturday",
+        "zondag": "Sunday", "Welke dag is het?": "What day is it?",
+        "Vandaag is het ...": "Today is ..."
+      },
+      "grammar": {
+        "point": "Welk / Welke (which)",
+        "explanation": "'Welke' is used with de-words and plurals; 'welk' with het-words. For days use 'welke dag'.",
+        "examples": ["Welke dag is het? (What day is it?)", "Het is maandag. (It is Monday.)", "Ik werk vijf dagen. (I work five days.)"]
+      },
+      "dialogue": {
+        "title": "Wanneer afspreken? (When to meet?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Welke dag is het vandaag?", "english": "What day is it today?"},
+          {"speaker": "B", "dutch": "Vandaag is het woensdag.", "english": "Today is Wednesday."},
+          {"speaker": "A", "dutch": "En wat is jouw telefoonnummer?", "english": "And what is your phone number?"},
+          {"speaker": "B", "dutch": "Mijn nummer is zes, vijf, drie, twee, één.", "english": "My number is 6, 5, 3, 2, 1."}
+        ]
+      },
+      "exercises": [
+        "Say the numbers 5, 12, 17, 20 in Dutch",
+        "What day comes after dinsdag?",
+        "How do you say 'Today is Friday' in Dutch?"
+      ],
+      "exercise_answers": [
+        "vijf, twaalf, zeventien, twintig",
+        "woensdag",
+        "Vandaag is het vrijdag."
+      ]
+    },
+    {
+      "id": 3,
+      "week": 2,
+      "title": "Personal Pronouns",
+      "topics": ["Subject pronouns", "Stressed vs unstressed forms", "Basic usage"],
+      "vocabulary": {
+        "ik": "I",
+        "jij / je": "you (singular, informal)",
+        "u": "you (formal/polite)",
+        "hij": "he",
+        "zij / ze": "she / they",
+        "het": "it",
+        "wij / we": "we",
+        "jullie": "you (plural)",
+        "zij / ze (plural)": "they",
+        "mijn": "my",
+        "jouw / je": "your",
+        "zijn": "his",
+        "haar": "her",
+        "ons / onze": "our",
+        "hun / hen": "their"
+      },
+      "grammar": {
+        "point": "Stressed vs unstressed pronouns",
+        "explanation": "Dutch has two forms: stressed (jij, wij, zij) and unstressed (je, we, ze). Use stressed when emphasizing. Both are correct in speech.",
+        "examples": ["Jij doet het! (YOU do it! — emphasis)", "Doe je het? (Do you do it? — normal)", "Wij zijn er klaar voor. (We are ready for it.)"]
+      },
+      "dialogue": {
+        "title": "Wie is wie? (Who is who?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wie is dat?", "english": "Who is that?"},
+          {"speaker": "B", "dutch": "Dat is mijn zus. Zij heet Lisa.", "english": "That is my sister. Her name is Lisa."},
+          {"speaker": "A", "dutch": "En hij? Is hij jouw broer?", "english": "And him? Is he your brother?"},
+          {"speaker": "B", "dutch": "Nee, hij is mijn vriend.", "english": "No, he is my friend."}
+        ]
+      },
+      "exercises": [
+        "Translate: 'She is my teacher and we are her students'",
+        "When do you use 'u' instead of 'jij'?",
+        "Fill in: ___ zijn Nederlandse studenten. (We are Dutch students.)"
+      ],
+      "exercise_answers": [
+        "Zij is mijn leraar en wij zijn haar studenten.",
+        "Use 'u' in formal situations: with strangers, elderly, authority figures.",
+        "Wij zijn Nederlandse studenten."
+      ]
+    },
+    {
+      "id": 4,
+      "week": 2,
+      "title": "The Verb 'Zijn' (To Be)",
+      "topics": ["Conjugating zijn", "Describing people and things", "Nationalities"],
+      "vocabulary": {
+        "ik ben": "I am",
+        "jij/je bent": "you are",
+        "hij/zij/het is": "he/she/it is",
+        "wij/we zijn": "we are",
+        "jullie zijn": "you (plural) are",
+        "zij/ze zijn": "they are",
+        "Nederlands": "Dutch",
+        "groot": "big/tall",
+        "klein": "small/short",
+        "oud": "old",
+        "jong": "young",
+        "mooi": "beautiful/nice",
+        "moe": "tired",
+        "ziek": "sick",
+        "blij": "happy",
+        "boos": "angry"
+      },
+      "grammar": {
+        "point": "Inverted word order with jij/je",
+        "explanation": "When 'jij/je' follows the verb (inverted), the -t ending drops: 'Ben jij?' not 'Bent jij?'. This only applies to jij/je.",
+        "examples": ["Jij bent student. (You are a student.)", "Bent jij student? — NO → Ben jij student? (Are you a student?)", "Hij is groot. (He is tall.)"]
+      },
+      "dialogue": {
+        "title": "Uit welk land kom je? (Which country are you from?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Ben jij Nederlands?", "english": "Are you Dutch?"},
+          {"speaker": "B", "dutch": "Nee, ik ben Iraans. En jij?", "english": "No, I am Iranian. And you?"},
+          {"speaker": "A", "dutch": "Ik ben Belgisch. Wij zijn allebei Europeaan.", "english": "I am Belgian. We are both European."},
+          {"speaker": "B", "dutch": "Ja! En zijn zij ook Europees?", "english": "Yes! And are they also European?"}
+        ]
+      },
+      "exercises": [
+        "Conjugate 'zijn' for all pronouns",
+        "Translate: 'Are you tired? — Yes, I am very tired.'",
+        "Why do you say 'Ben jij?' and not 'Bent jij?'"
+      ],
+      "exercise_answers": [
+        "ik ben, jij/je bent, hij/zij/het is, wij/we zijn, jullie zijn, zij/ze zijn",
+        "Ben jij moe? — Ja, ik ben erg moe.",
+        "When jij/je follows the verb in a question, the -t drops from the verb."
+      ]
+    },
+    {
+      "id": 5,
+      "week": 3,
+      "title": "The Verb 'Hebben' & Basic Verbs",
+      "topics": ["Conjugating hebben", "Common regular verbs", "Simple sentences"],
+      "vocabulary": {
+        "ik heb": "I have",
+        "jij/je hebt": "you have",
+        "hij/zij/het heeft": "he/she/it has",
+        "wij/we hebben": "we have",
+        "jullie hebben": "you (plural) have",
+        "zij/ze hebben": "they have",
+        "werken": "to work",
+        "wonen": "to live/reside",
+        "leren": "to learn/teach",
+        "spreken": "to speak",
+        "eten": "to eat",
+        "drinken": "to drink",
+        "lopen": "to walk",
+        "rijden": "to drive/ride",
+        "een huis": "a house",
+        "een auto": "a car",
+        "een baan": "a job"
+      },
+      "grammar": {
+        "point": "Regular verb conjugation: stem + endings",
+        "explanation": "Find the stem by removing -en from the infinitive. For 'ik' use just the stem; for jij/hij/zij/het add -t; for plural add -en (same as infinitive).",
+        "examples": ["werken → werk: ik werk, jij werkt, hij werkt, wij werken", "wonen → woon: ik woon, jij woont, hij woont, wij wonen", "Note: 't kofschip rule determines -te vs -de in past tense (later lesson)"]
+      },
+      "dialogue": {
+        "title": "Wat doe je voor werk? (What do you do for work?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Heb jij een baan?", "english": "Do you have a job?"},
+          {"speaker": "B", "dutch": "Ja, ik werk in Amsterdam. En jij?", "english": "Yes, I work in Amsterdam. And you?"},
+          {"speaker": "A", "dutch": "Ik leer Nederlands en ik woon in Utrecht.", "english": "I am learning Dutch and I live in Utrecht."},
+          {"speaker": "B", "dutch": "Geweldig! Wij spreken allemaal Nederlands!", "english": "Amazing! We all speak Dutch!"}
+        ]
+      },
+      "exercises": [
+        "Conjugate 'leren' for all pronouns",
+        "Translate: 'She has a car and he walks to work'",
+        "What is the stem of 'spreken'?"
+      ],
+      "exercise_answers": [
+        "ik leer, jij leert, hij/zij/het leert, wij leren, jullie leren, zij leren",
+        "Zij heeft een auto en hij loopt naar zijn werk.",
+        "spreek (remove -en: sprek → but the e doubles to keep pronunciation: spreek)"
+      ]
+    },
+    {
+      "id": 6,
+      "week": 3,
+      "title": "Question Words",
+      "topics": ["Interrogative words", "Forming questions", "Word order in questions"],
+      "vocabulary": {
+        "wat": "what",
+        "wie": "who",
+        "waar": "where",
+        "wanneer": "when",
+        "hoe": "how",
+        "hoe laat": "what time (how late)",
+        "hoe veel": "how much/many",
+        "waarom": "why",
+        "welk/welke": "which",
+        "waarheen / waar naartoe": "where to",
+        "vanwaar / waar vandaan": "where from"
+      },
+      "grammar": {
+        "point": "Question word order: QW + V + S + ...",
+        "explanation": "Questions start with the question word, followed immediately by the verb, then the subject. The verb always stays in second position.",
+        "examples": ["Waar woon jij? (Where do you live?)", "Wat eet hij? (What does he eat?)", "Wanneer werkt zij? (When does she work?)", "Hoe laat is het? (What time is it?)"]
+      },
+      "dialogue": {
+        "title": "Een interview (An interview)",
+        "lines": [
+          {"speaker": "A", "dutch": "Hoe heet jij en waar kom je vandaan?", "english": "What is your name and where are you from?"},
+          {"speaker": "B", "dutch": "Ik heet Sara en ik kom uit Iran.", "english": "My name is Sara and I come from Iran."},
+          {"speaker": "A", "dutch": "Waarom leer jij Nederlands?", "english": "Why are you learning Dutch?"},
+          {"speaker": "B", "dutch": "Omdat ik in Nederland wil wonen!", "english": "Because I want to live in the Netherlands!"}
+        ]
+      },
+      "exercises": [
+        "Form a question: you want to ask where someone lives",
+        "Ask 'how many languages do you speak?' in Dutch",
+        "Translate: 'Why is he angry?'"
+      ],
+      "exercise_answers": [
+        "Waar woon jij? / Waar woont u?",
+        "Hoeveel talen spreek jij?",
+        "Waarom is hij boos?"
+      ]
+    },
+    {
+      "id": 7,
+      "week": 4,
+      "title": "Articles & Nouns (De / Het)",
+      "topics": ["De vs het words", "Indefinite article een", "Plural formation"],
+      "vocabulary": {
+        "de man": "the man",
+        "de vrouw": "the woman",
+        "de jongen": "the boy",
+        "de stad": "the city",
+        "de tafel": "the table",
+        "het kind": "the child",
+        "het boek": "the book",
+        "het huis": "the house",
+        "het water": "the water",
+        "een": "a / an",
+        "de/het ... -en": "plural (most nouns)",
+        "de ... -s": "plural (nouns ending in -el, -em, -en, -er + short vowel)"
+      },
+      "grammar": {
+        "point": "De vs Het: the two Dutch genders",
+        "explanation": "Dutch has two articles: 'de' (common gender, ~75% of nouns) and 'het' (neuter, ~25%). There's no perfect rule — you must learn them. All plurals use 'de'. Diminutives (-je) always take 'het'.",
+        "examples": ["de man → de mannen (men)", "het kind → de kinderen (children)", "het boek → de boeken (books)", "de tafel → de tafels (tables)", "een boek (a book), een man (a man)"]
+      },
+      "dialogue": {
+        "title": "In de winkel (In the shop)",
+        "lines": [
+          {"speaker": "A", "dutch": "Is dat een de-woord of een het-woord?", "english": "Is that a de-word or a het-word?"},
+          {"speaker": "B", "dutch": "Het boek is een het-woord, maar de tafel is een de-woord.", "english": "The book is a het-word, but the table is a de-word."},
+          {"speaker": "A", "dutch": "Hoeveel boeken heb jij?", "english": "How many books do you have?"},
+          {"speaker": "B", "dutch": "Ik heb twaalf boeken!", "english": "I have twelve books!"}
+        ]
+      },
+      "exercises": [
+        "What article does 'kind' (child) take? And its plural?",
+        "Make these words plural: boek, man, tafel, vrouw",
+        "Fill in: ___ huis is groot en ___ kinderen spelen buiten."
+      ],
+      "exercise_answers": [
+        "het kind → de kinderen",
+        "boeken, mannen, tafels, vrouwen",
+        "Het huis is groot en de kinderen spelen buiten."
+      ]
+    },
+    {
+      "id": 8,
+      "week": 4,
+      "title": "Common Nouns: Family, Home & Food",
+      "topics": ["Family vocabulary", "Rooms in a house", "Basic food items"],
+      "vocabulary": {
+        "de vader": "father",
+        "de moeder": "mother",
+        "de broer": "brother",
+        "de zus": "sister",
+        "de grootvader / opa": "grandfather",
+        "de grootmoeder / oma": "grandmother",
+        "de keuken": "kitchen",
+        "de woonkamer": "living room",
+        "de slaapkamer": "bedroom",
+        "het brood": "bread",
+        "de kaas": "cheese",
+        "het vlees": "meat",
+        "de groente": "vegetables",
+        "het fruit": "fruit",
+        "de melk": "milk",
+        "het ei / de eieren": "egg / eggs",
+        "de koffie": "coffee",
+        "de thee": "tea"
+      },
+      "grammar": {
+        "point": "Possessives with family",
+        "explanation": "Use mijn (my), jouw (your), zijn (his), haar (her), ons/onze (our), hun (their). 'Ons' before het-words; 'onze' before de-words and plurals.",
+        "examples": ["mijn vader (my father)", "haar zus (her sister)", "ons huis (our house — het huis)", "onze keuken (our kitchen — de keuken)"]
+      },
+      "dialogue": {
+        "title": "Mijn familie (My family)",
+        "lines": [
+          {"speaker": "A", "dutch": "Heb jij broers of zussen?", "english": "Do you have brothers or sisters?"},
+          {"speaker": "B", "dutch": "Ja, ik heb één broer en twee zussen.", "english": "Yes, I have one brother and two sisters."},
+          {"speaker": "A", "dutch": "Wonen zij bij jullie thuis?", "english": "Do they live at your home?"},
+          {"speaker": "B", "dutch": "Mijn broer woont in de keuken — hij kookt altijd!", "english": "My brother lives in the kitchen — he always cooks!"}
+        ]
+      },
+      "exercises": [
+        "Translate: 'My grandmother lives in our house'",
+        "Name 3 rooms in a Dutch house",
+        "What is the Dutch word for eggs (plural)?"
+      ],
+      "exercise_answers": [
+        "Mijn oma woont in ons huis.",
+        "de keuken, de woonkamer, de slaapkamer (also: de badkamer=bathroom, de gang=hallway)",
+        "de eieren"
+      ]
+    },
+    {
+      "id": 9,
+      "week": 5,
+      "title": "Colors & Basic Adjectives",
+      "topics": ["Colors", "Common adjectives", "Adjective inflection with -e"],
+      "vocabulary": {
+        "rood": "red",
+        "blauw": "blue",
+        "groen": "green",
+        "geel": "yellow",
+        "wit": "white",
+        "zwart": "black",
+        "oranje": "orange",
+        "paars": "purple",
+        "bruin": "brown",
+        "grijs": "grey",
+        "groot": "big",
+        "klein": "small",
+        "lang": "long / tall",
+        "kort": "short",
+        "mooi": "beautiful",
+        "lelijk": "ugly",
+        "duur": "expensive",
+        "goedkoop": "cheap",
+        "nieuw": "new",
+        "oud": "old"
+      },
+      "grammar": {
+        "point": "Adjective inflection: when to add -e",
+        "explanation": "Add -e to adjectives before nouns in most cases. Exception: no -e when the adjective follows a het-noun with indefinite article 'een'.",
+        "examples": ["de rode auto (the red car — de-word → add -e)", "het blauwe huis (the blue house — het-word definite → add -e)", "een groot huis (a big house — het-word + een → NO -e)", "een grote auto (a big car — de-word + een → add -e)"]
+      },
+      "dialogue": {
+        "title": "Kleren kopen (Buying clothes)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wat is jouw lievelingskleur?", "english": "What is your favourite colour?"},
+          {"speaker": "B", "dutch": "Mijn lievelingskleur is blauw. Die blauwe jas is mooi!", "english": "My favourite colour is blue. That blue coat is nice!"},
+          {"speaker": "A", "dutch": "Is het een dure jas?", "english": "Is it an expensive coat?"},
+          {"speaker": "B", "dutch": "Nee, het is een goedkope maar mooie jas.", "english": "No, it is a cheap but nice coat."}
+        ]
+      },
+      "exercises": [
+        "Translate: 'a new red car' (de auto)",
+        "Translate: 'a big house' (het huis)",
+        "Describe something in your room using a Dutch color"
+      ],
+      "exercise_answers": [
+        "een nieuwe rode auto",
+        "een groot huis (no -e because het-word + een)",
+        "Open answer — e.g., 'Mijn tafel is bruin.' (My table is brown.)"
+      ]
+    },
+    {
+      "id": 10,
+      "week": 5,
+      "title": "Telling Time & Daily Routine",
+      "topics": ["Clock time", "Daily routine verbs", "Frequency words"],
+      "vocabulary": {
+        "Hoe laat is het?": "What time is it?",
+        "Het is ...": "It is ...",
+        "uur": "o'clock / hour",
+        "half": "half past (the next hour)",
+        "kwart over": "quarter past",
+        "kwart voor": "quarter to",
+        "'s ochtends": "in the morning",
+        "'s middags": "in the afternoon",
+        "'s avonds": "in the evening",
+        "'s nachts": "at night",
+        "opstaan": "to get up",
+        "ontbijten": "to have breakfast",
+        "werken": "to work",
+        "lunchen": "to have lunch",
+        "koken": "to cook",
+        "eten": "to eat",
+        "slapen": "to sleep",
+        "altijd": "always",
+        "vaak": "often",
+        "soms": "sometimes",
+        "nooit": "never"
+      },
+      "grammar": {
+        "point": "Dutch clock: half means 'half before' not 'half past'!",
+        "explanation": "In Dutch, 'half drie' means 2:30 (half an hour before 3), NOT 3:30. This trips up English speakers! For quarter: 'kwart over twee' = 2:15; 'kwart voor drie' = 2:45.",
+        "examples": ["Het is half drie. = It is 2:30", "Het is kwart over twee. = It is 2:15", "Het is kwart voor drie. = It is 2:45", "Het is drie uur. = It is 3:00"]
+      },
+      "dialogue": {
+        "title": "Mijn dag (My day)",
+        "lines": [
+          {"speaker": "A", "dutch": "Hoe laat sta jij op?", "english": "What time do you get up?"},
+          {"speaker": "B", "dutch": "Ik sta op om half zeven 's ochtends.", "english": "I get up at 6:30 in the morning."},
+          {"speaker": "A", "dutch": "En hoe laat eet je 's avonds?", "english": "And what time do you eat in the evening?"},
+          {"speaker": "B", "dutch": "Meestal om half zeven 's avonds!", "english": "Usually at 6:30 in the evening!"}
+        ]
+      },
+      "exercises": [
+        "What does 'half acht' mean in English?",
+        "How do you say 9:15 in Dutch?",
+        "Describe your morning routine in 2 Dutch sentences"
+      ],
+      "exercise_answers": [
+        "7:30 (half an hour before eight)",
+        "kwart over negen",
+        "Open answer — e.g., 'Ik sta op om zeven uur. Ik ontbijt om half acht.'"
+      ]
+    },
+    {
+      "id": 11,
+      "week": 6,
+      "title": "Food & Ordering in a Restaurant",
+      "topics": ["Food vocabulary", "Ordering phrases", "Polite requests"],
+      "vocabulary": {
+        "de soep": "soup",
+        "het brood": "bread",
+        "de salade": "salad",
+        "de pasta": "pasta",
+        "de vis": "fish",
+        "het dessert": "dessert",
+        "de rekening": "the bill",
+        "de ober": "waiter",
+        "bestellen": "to order",
+        "Mag ik ...?": "May I have ...?",
+        "Ik wil graag ...": "I would like ...",
+        "Kunt u mij ... brengen?": "Can you bring me ...?",
+        "Wat raadt u aan?": "What do you recommend?",
+        "zonder": "without",
+        "met": "with",
+        "lekker": "tasty/delicious",
+        "heerlijk": "delicious",
+        "Eet smakelijk!": "Enjoy your meal!"
+      },
+      "grammar": {
+        "point": "Modal verbs: mogen, willen, kunnen",
+        "explanation": "'Mogen' (may/be allowed), 'willen' (to want), 'kunnen' (can/be able). Modal verbs send the main verb to the END of the sentence as infinitive.",
+        "examples": ["Mag ik de rekening? (May I have the bill?)", "Ik wil graag een soep bestellen. (I would like to order a soup.)", "Kunt u mij helpen? (Can you help me?)"]
+      },
+      "dialogue": {
+        "title": "In het restaurant (In the restaurant)",
+        "lines": [
+          {"speaker": "Ober", "dutch": "Goedenavond! Wat mag het zijn?", "english": "Good evening! What can I get you?"},
+          {"speaker": "Gast", "dutch": "Ik wil graag de soep en daarna de vis, alstublieft.", "english": "I would like the soup and then the fish, please."},
+          {"speaker": "Ober", "dutch": "Uitstekend! En wilt u iets drinken?", "english": "Excellent! And would you like something to drink?"},
+          {"speaker": "Gast", "dutch": "Ja, een glas water, alstublieft. En mag ik later de rekening?", "english": "Yes, a glass of water, please. And may I have the bill later?"}
+        ]
+      },
+      "exercises": [
+        "How do you politely ask for the bill?",
+        "Translate: 'I would like soup without bread'",
+        "What does 'Eet smakelijk' mean and when do you say it?"
+      ],
+      "exercise_answers": [
+        "Mag ik de rekening, alstublieft?",
+        "Ik wil graag de soep zonder brood.",
+        "It means 'Enjoy your meal!' — said before eating, like the French 'Bon appétit'."
+      ]
+    },
+    {
+      "id": 12,
+      "week": 6,
+      "title": "Shopping Dialogues",
+      "topics": ["Shopping vocabulary", "Prices", "Asking for sizes/colors"],
+      "vocabulary": {
+        "de winkel": "shop/store",
+        "de supermarkt": "supermarket",
+        "de prijs": "price",
+        "euro": "euro",
+        "cent": "cent",
+        "kopen": "to buy",
+        "verkopen": "to sell",
+        "betalen": "to pay",
+        "kosten": "to cost",
+        "Hoeveel kost dit?": "How much does this cost?",
+        "Dat is te duur.": "That is too expensive.",
+        "Heeft u dit in maat ...?": "Do you have this in size ...?",
+        "Ik zoek ...": "I am looking for ...",
+        "Heeft u ...?": "Do you have ...?",
+        "contant": "cash",
+        "met pin": "by card (PIN)",
+        "de kassière": "cashier (female)",
+        "de kassier": "cashier (male)"
+      },
+      "grammar": {
+        "point": "Separable verbs: kopen, betalen, uitproberen",
+        "explanation": "Some Dutch verbs are 'separable': the prefix splits off and goes to the END of the clause in simple present/past. Example: 'aankomen' (to arrive) → 'Ik kom aan.' (not 'Ik aankom.')",
+        "examples": ["uitproberen → Ik probeer het uit. (I try it on.)", "aankomen → Wij komen aan om drie uur. (We arrive at three.)", "meenemen → Neemt u het mee? (Are you taking it with you?)"]
+      },
+      "dialogue": {
+        "title": "In de kledingwinkel (In the clothing shop)",
+        "lines": [
+          {"speaker": "Klant", "dutch": "Heeft u dit shirt in het blauw?", "english": "Do you have this shirt in blue?"},
+          {"speaker": "Verkoper", "dutch": "Ja, in welke maat?", "english": "Yes, in which size?"},
+          {"speaker": "Klant", "dutch": "Maat medium. Hoeveel kost het?", "english": "Size medium. How much does it cost?"},
+          {"speaker": "Verkoper", "dutch": "Het kost vijfentwintig euro. Betaalt u contant of met pin?", "english": "It costs 25 euros. Are you paying by cash or card?"}
+        ]
+      },
+      "exercises": [
+        "Translate: '25 euros' and '3 euros 50' in Dutch",
+        "How do you ask 'Do you have this in red?' in Dutch?",
+        "Use a separable verb: say 'I try on the shirt'"
+      ],
+      "exercise_answers": [
+        "vijfentwintig euro; drie euro vijftig",
+        "Heeft u dit in het rood?",
+        "Ik probeer het shirt uit."
+      ]
+    },
+    {
+      "id": 13,
+      "week": 7,
+      "title": "Places in the City",
+      "topics": ["City locations", "Public transport", "Going to places"],
+      "vocabulary": {
+        "het station": "train station",
+        "de bus": "bus",
+        "de tram": "tram",
+        "de metro": "metro/subway",
+        "de fiets": "bicycle",
+        "het ziekenhuis": "hospital",
+        "de apotheek": "pharmacy",
+        "de bibliotheek": "library",
+        "het gemeentehuis": "town hall",
+        "de school": "school",
+        "de universiteit": "university",
+        "het park": "park",
+        "het museum": "museum",
+        "de markt": "market",
+        "naar": "to (direction)",
+        "van ... naar ...": "from ... to ...",
+        "met de fiets": "by bicycle",
+        "met de bus": "by bus",
+        "te voet": "on foot"
+      },
+      "grammar": {
+        "point": "Preposition 'naar' for movement toward",
+        "explanation": "Use 'naar' when moving TOWARD a place. Use 'in' or 'op' when already there. After 'zijn' (to be/stay), use 'in' for cities/countries.",
+        "examples": ["Ik ga naar school. (I go to school.)", "Ik ben op school. (I am at school.)", "Zij woont in Amsterdam. (She lives in Amsterdam.)", "Hij gaat naar Amsterdam. (He goes to Amsterdam.)"]
+      },
+      "dialogue": {
+        "title": "Hoe kom ik daar? (How do I get there?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Hoe ga jij naar school?", "english": "How do you get to school?"},
+          {"speaker": "B", "dutch": "Ik ga met de fiets. Het is twintig minuten rijden.", "english": "I go by bicycle. It is twenty minutes cycling."},
+          {"speaker": "A", "dutch": "En naar de bibliotheek?", "english": "And to the library?"},
+          {"speaker": "B", "dutch": "Dat gaat te voet of met de bus.", "english": "That goes on foot or by bus."}
+        ]
+      },
+      "exercises": [
+        "Translate: 'I go to the market by bicycle'",
+        "What's the difference between 'naar' and 'in'?",
+        "Name 4 places in a Dutch city in Dutch"
+      ],
+      "exercise_answers": [
+        "Ik ga met de fiets naar de markt.",
+        "'Naar' = movement toward a destination; 'in' = already located there.",
+        "het station, de bibliotheek, het museum, het park (any 4 from vocabulary)"
+      ]
+    },
+    {
+      "id": 14,
+      "week": 7,
+      "title": "Asking for Directions",
+      "topics": ["Direction vocabulary", "Giving directions", "Street language"],
+      "vocabulary": {
+        "rechtdoor": "straight ahead",
+        "links": "left",
+        "rechts": "right",
+        "Ga ...": "Go ...",
+        "Sla ... af": "Turn ...",
+        "het kruispunt": "crossroads/intersection",
+        "de hoek": "corner",
+        "de brug": "bridge",
+        "tegenover": "opposite",
+        "naast": "next to",
+        "vlakbij": "nearby",
+        "ver weg": "far away",
+        "Weet u waar ... is?": "Do you know where ... is?",
+        "Kunt u mij de weg wijzen?": "Can you show me the way?",
+        "Excuseer mij": "Excuse me",
+        "minuten lopen": "minutes walking"
+      },
+      "grammar": {
+        "point": "Imperative (command) form",
+        "explanation": "The imperative uses just the verb stem. For formal directions add 'u': 'Gaat u rechtdoor' or informally 'Ga rechtdoor'. Separable verbs: 'Sla rechts af' (the 'af' goes to the end).",
+        "examples": ["Ga rechtdoor! (Go straight ahead!)", "Sla links af! (Turn left!)", "Neem de eerste straat rechts. (Take the first street on the right.)"]
+      },
+      "dialogue": {
+        "title": "De weg vragen (Asking for directions)",
+        "lines": [
+          {"speaker": "A", "dutch": "Excuseer mij, weet u waar het station is?", "english": "Excuse me, do you know where the station is?"},
+          {"speaker": "B", "dutch": "Ja! Ga rechtdoor, sla dan rechts af bij het kruispunt.", "english": "Yes! Go straight ahead, then turn right at the crossroads."},
+          {"speaker": "A", "dutch": "Is het ver weg?", "english": "Is it far away?"},
+          {"speaker": "B", "dutch": "Nee, het is vijf minuten lopen.", "english": "No, it is five minutes walking."}
+        ]
+      },
+      "exercises": [
+        "Give directions: 'Go straight, turn left at the bridge'",
+        "How do you say 'Excuse me, where is the pharmacy?'",
+        "What does 'vlakbij' mean?"
+      ],
+      "exercise_answers": [
+        "Ga rechtdoor, sla links af bij de brug.",
+        "Excuseer mij, weet u waar de apotheek is?",
+        "Nearby / close by"
+      ]
+    },
+    {
+      "id": 15,
+      "week": 8,
+      "title": "Weather & Seasons",
+      "topics": ["Weather expressions", "Seasons and months", "Weather small talk"],
+      "vocabulary": {
+        "het weer": "the weather",
+        "de zon": "the sun",
+        "de regen": "the rain",
+        "de wind": "the wind",
+        "de sneeuw": "the snow",
+        "de mist": "the fog",
+        "zonnig": "sunny",
+        "bewolkt": "cloudy",
+        "regenachtig": "rainy",
+        "winderig": "windy",
+        "nat": "wet",
+        "droog": "dry",
+        "warm": "warm",
+        "koud": "cold",
+        "lente": "spring",
+        "zomer": "summer",
+        "herfst": "autumn",
+        "winter": "winter",
+        "Het regent.": "It is raining.",
+        "Het sneeuwt.": "It is snowing.",
+        "Het is ... graden.": "It is ... degrees."
+      },
+      "grammar": {
+        "point": "Impersonal 'het' for weather",
+        "explanation": "Weather expressions use impersonal 'het' (it) as subject, which is required even though it doesn't refer to anything: 'Het regent.' You cannot drop the 'het'.",
+        "examples": ["Het regent. (It is raining.)", "Het waait. (It is windy.)", "Het is tien graden. (It is ten degrees.)", "Het wordt warm. (It is getting warm.)"]
+      },
+      "dialogue": {
+        "title": "Praten over het weer (Talking about the weather)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wat een slecht weer vandaag!", "english": "What bad weather today!"},
+          {"speaker": "B", "dutch": "Ja, het regent de hele dag. Typisch Nederland!", "english": "Yes, it is raining all day. Typical Netherlands!"},
+          {"speaker": "A", "dutch": "In de zomer is het beter, toch?", "english": "In summer it is better, right?"},
+          {"speaker": "B", "dutch": "Soms! Maar de lente is mijn favoriete seizoen.", "english": "Sometimes! But spring is my favourite season."}
+        ]
+      },
+      "exercises": [
+        "Describe today's weather in one Dutch sentence",
+        "What are the four Dutch seasons?",
+        "Translate: 'It is cold and windy in the winter'"
+      ],
+      "exercise_answers": [
+        "Open answer — e.g., 'Het is zonnig en warm vandaag.'",
+        "lente, zomer, herfst, winter",
+        "Het is koud en winderig in de winter."
+      ]
+    },
+    {
+      "id": 16,
+      "week": 8,
+      "title": "Months, Dates & Making Plans",
+      "topics": ["Months", "Ordinal numbers", "Making appointments"],
+      "vocabulary": {
+        "januari": "January", "februari": "February", "maart": "March",
+        "april": "April", "mei": "May", "juni": "June",
+        "juli": "July", "augustus": "August", "september": "September",
+        "oktober": "October", "november": "November", "december": "December",
+        "eerste": "first", "tweede": "second", "derde": "third",
+        "vierde": "fourth", "vijfde": "fifth", "twintigste": "twentieth",
+        "Wanneer is jouw verjaardag?": "When is your birthday?",
+        "Mijn verjaardag is op ...": "My birthday is on ...",
+        "een afspraak maken": "to make an appointment",
+        "Kun jij ...?": "Can you ...?",
+        "Ik ben vrij op ...": "I am free on ..."
+      },
+      "grammar": {
+        "point": "Dates: op + de + ordinal + van + month",
+        "explanation": "Dutch dates: 'op de vijfde van januari' or shorter 'op vijf januari'. Ordinal numbers 1-19 add -de; 20+ add -ste (but 'eerste' is irregular).",
+        "examples": ["Vandaag is het de vijftiende juni. (Today is the 15th of June.)", "Mijn verjaardag is op de eerste mei. (My birthday is on the 1st of May.)", "We spreken af op donderdag de derde. (We meet on Thursday the 3rd.)"]
+      },
+      "dialogue": {
+        "title": "Een afspraak maken (Making an appointment)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wanneer is jouw verjaardag?", "english": "When is your birthday?"},
+          {"speaker": "B", "dutch": "Op de zesde augustus. En die van jou?", "english": "On the 6th of August. And yours?"},
+          {"speaker": "A", "dutch": "De eerste januari — nieuwjaarsdag!", "english": "The 1st of January — New Year's Day!"},
+          {"speaker": "B", "dutch": "Kun jij vrijdag komen? Dan vieren we het samen!", "english": "Can you come on Friday? Then we celebrate it together!"}
+        ]
+      },
+      "exercises": [
+        "How do you say 'the third of March' in Dutch?",
+        "What is the ordinal for 20 in Dutch?",
+        "Say your birthday in Dutch using the full date format"
+      ],
+      "exercise_answers": [
+        "de derde maart / de derde van maart",
+        "twintigste",
+        "Open answer — e.g., 'Mijn verjaardag is op de [ordinal] [month].'"
+      ]
+    },
+    {
+      "id": 17,
+      "week": 9,
+      "title": "Regular Verb Conjugation in Depth",
+      "topics": ["Present tense patterns", "The 't Kofschip rule", "Stem changes"],
+      "vocabulary": {
+        "werken": "to work → werk",
+        "leven": "to live → leef",
+        "reizen": "to travel → reis",
+        "schrijven": "to write → schrijf",
+        "lezen": "to read → lees",
+        "rijden": "to drive → rijd",
+        "studeren": "to study → studeer",
+        "helpen": "to help → help",
+        "kijken": "to watch → kijk",
+        "luisteren": "to listen → luister"
+      },
+      "grammar": {
+        "point": "'t Kofschip rule for -t or -d in stem",
+        "explanation": "When the stem ends in a letter from 't kofschip' (t, k, f, s, ch, p), the past tense adds -te/-ten. Other consonants add -de/-den. This rule also affects whether the 3rd person present adds -t. Trick: say 't KOFSCHIP — if the last consonant of the stem is in 'FOKSCHAAP' or 't kofschip', use -t.",
+        "examples": ["werken: stem=werk → jij werkt (t is in 't kofschip)", "leven: stem=leef → jij leeft (f is in 't kofschip)", "reizen: stem=reis → jij reist (s is in 't kofschip)", "rijden: stem=rijd → jij rijdt BUT past: reed (irregular)"]
+      },
+      "dialogue": {
+        "title": "Wat lees je? (What are you reading?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wat lees jij op dit moment?", "english": "What are you reading at the moment?"},
+          {"speaker": "B", "dutch": "Ik lees een boek over Nederlandse geschiedenis.", "english": "I am reading a book about Dutch history."},
+          {"speaker": "A", "dutch": "Schrijf jij ook?", "english": "Do you also write?"},
+          {"speaker": "B", "dutch": "Ja, ik schrijf elke dag in mijn dagboek.", "english": "Yes, I write in my diary every day."}
+        ]
+      },
+      "exercises": [
+        "Conjugate 'schrijven' for all persons",
+        "What does 't Kofschip help you remember?",
+        "Conjugate 'studeren' and 'kijken' for jij and hij"
+      ],
+      "exercise_answers": [
+        "ik schrijf, jij schrijft, hij/zij schrijft, wij schrijven, jullie schrijven, zij schrijven",
+        "Whether to use -te/-ten or -de/-den in the past tense (and -t endings in present)",
+        "jij studeert / hij studeert; jij kijkt / hij kijkt"
+      ]
+    },
+    {
+      "id": 18,
+      "week": 9,
+      "title": "Common Irregular Verbs",
+      "topics": ["Strong verbs", "Key irregular verbs", "Present tense irregulars"],
+      "vocabulary": {
+        "gaan": "to go → ga/gaat/gaan",
+        "komen": "to come → kom/komt/komen",
+        "zien": "to see → zie/ziet/zien",
+        "doen": "to do → doe/doet/doen",
+        "weten": "to know (facts) → weet/weet/weten",
+        "kennen": "to know (people/places) → ken/kent/kennen",
+        "denken": "to think → denk/denkt/denken",
+        "vinden": "to find/think → vind/vindt/vinden",
+        "zitten": "to sit → zit/zit/zitten",
+        "staan": "to stand → sta/staat/staan",
+        "liggen": "to lie → lig/ligt/liggen",
+        "lopen": "to walk/run → loop/loopt/lopen"
+      },
+      "grammar": {
+        "point": "Weten vs kennen: two ways to 'know'",
+        "explanation": "'Weten' = to know a fact (something you can state). 'Kennen' = to know/be familiar with a person, place, or thing. This distinction exists in many European languages.",
+        "examples": ["Ik weet waar hij woont. (I know where he lives — a fact)", "Ik ken hem goed. (I know him well — familiarity)", "Weet jij de weg? (Do you know the way? — information)", "Ken jij Amsterdam? (Do you know Amsterdam? — familiar with it?)"]
+      },
+      "dialogue": {
+        "title": "Wat vind je ervan? (What do you think of it?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Ken jij dit restaurant?", "english": "Do you know this restaurant?"},
+          {"speaker": "B", "dutch": "Nee, maar ik weet dat het erg lekker is.", "english": "No, but I know that it is very tasty."},
+          {"speaker": "A", "dutch": "Wat vind jij van Nederlandse keuken?", "english": "What do you think of Dutch cuisine?"},
+          {"speaker": "B", "dutch": "Ik vind het goed! Maar ik zie dat jij liever pasta eet.", "english": "I think it is good! But I see that you prefer to eat pasta."}
+        ]
+      },
+      "exercises": [
+        "Conjugate 'gaan' for all pronouns",
+        "Choose: weten or kennen — 'Ik ___ haar naam niet.'",
+        "Translate: 'We see that he does not know the way'"
+      ],
+      "exercise_answers": [
+        "ik ga, jij gaat, hij/zij/het gaat, wij gaan, jullie gaan, zij gaan",
+        "weet — because her name is a fact: 'Ik weet haar naam niet.'",
+        "Wij zien dat hij de weg niet weet."
+      ]
+    },
+    {
+      "id": 19,
+      "week": 10,
+      "title": "Simple Past Tense (Weak Verbs)",
+      "topics": ["Weak past tense -te/-de", "'t Kofschip applied", "Past narration"],
+      "vocabulary": {
+        "werkte": "worked",
+        "woonde": "lived",
+        "leerde": "learned",
+        "speelde": "played",
+        "kookte": "cooked",
+        "reisde": "traveled",
+        "belde": "called",
+        "luisterde": "listened",
+        "gisteren": "yesterday",
+        "vorig jaar": "last year",
+        "toen": "then / at that time",
+        "daarna": "after that"
+      },
+      "grammar": {
+        "point": "Weak past tense: stem + -te(n) or -de(n)",
+        "explanation": "Take the verb stem. If the last consonant is in 't kofschip' (t,k,f,s,ch,p) add -te (singular) or -ten (plural). Otherwise add -de or -den. For 'ik', 'jij', 'hij/zij/het': use singular. For wij/jullie/zij: use plural.",
+        "examples": ["werken: stem=werk → ik werkte, wij werkten (k is in 't kofschip → -te)", "leven: stem=leef → ik leefde, wij leefden (f → but doubled! → leef+de)", "reizen: stem=reis → ik reisde, wij reisden (s in kofschip but d used? No: s IS in kofschip → -te! ik reiste)", "Note: a voiced consonant that becomes voiceless in the stem uses -te"]
+      },
+      "dialogue": {
+        "title": "Gisteren (Yesterday)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wat deed jij gisteren?", "english": "What did you do yesterday?"},
+          {"speaker": "B", "dutch": "Ik werkte de hele dag en daarna kookte ik thuis.", "english": "I worked all day and after that I cooked at home."},
+          {"speaker": "A", "dutch": "Reisde je naar kantoor?", "english": "Did you travel to the office?"},
+          {"speaker": "B", "dutch": "Nee, ik werkte thuis. Ik luisterde de hele dag naar muziek.", "english": "No, I worked from home. I listened to music all day."}
+        ]
+      },
+      "exercises": [
+        "Put into past tense: 'Ik woon in Amsterdam'",
+        "Past tense of 'koken' — does it take -te or -de?",
+        "Write 2 sentences about what you did yesterday in Dutch"
+      ],
+      "exercise_answers": [
+        "Ik woonde in Amsterdam.",
+        "-te: stem=kook, k is in 't kofschip → ik kookte",
+        "Open answer — e.g., 'Gisteren werkte ik. Daarna at ik pizza.'"
+      ]
+    },
+    {
+      "id": 20,
+      "week": 10,
+      "title": "Past Tense: Strong Verbs & Perfect Tense",
+      "topics": ["Strong (irregular) past", "Hebben + past participle", "Zijn + past participle"],
+      "vocabulary": {
+        "ging": "went (gaan)",
+        "kwam": "came (komen)",
+        "zag": "saw (zien)",
+        "deed": "did (doen)",
+        "was": "was (zijn)",
+        "had": "had (hebben)",
+        "reed": "drove (rijden)",
+        "schreef": "wrote (schrijven)",
+        "at": "ate (eten)",
+        "dronk": "drank (drinken)",
+        "liep": "walked (lopen)",
+        "gevonden": "found (vinden)",
+        "gedaan": "done (doen)",
+        "gegeten": "eaten (eten)",
+        "gegaan": "gone (gaan)"
+      },
+      "grammar": {
+        "point": "Perfect tense: hebben/zijn + past participle (ge-...-(t/d))",
+        "explanation": "For most verbs use 'hebben'. Use 'zijn' for: motion verbs (gaan, komen, rijden, lopen), change of state (worden=become, sterven=die), and 'blijven' (stay). Past participle = ge + stem + t (kofschip) or d.",
+        "examples": ["Ik heb gegeten. (I have eaten.)", "Ik ben gegaan. (I have gone.)", "Zij heeft het gedaan. (She has done it.)", "Wij zijn gisteren aangekomen. (We arrived yesterday.)"]
+      },
+      "dialogue": {
+        "title": "Heb je het al gedaan? (Have you done it yet?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Heb je al gegeten?", "english": "Have you eaten yet?"},
+          {"speaker": "B", "dutch": "Nee, ik ben net thuisgekomen.", "english": "No, I just got home."},
+          {"speaker": "A", "dutch": "En ben je naar de winkel geweest?", "english": "And did you go to the shop?"},
+          {"speaker": "B", "dutch": "Ja, ik heb brood en kaas gekocht.", "english": "Yes, I bought bread and cheese."}
+        ]
+      },
+      "exercises": [
+        "Form the perfect tense: 'gaan' (I have gone)",
+        "Form the perfect tense: 'kopen' (she has bought)",
+        "Why do you use 'zijn' with 'komen'?"
+      ],
+      "exercise_answers": [
+        "Ik ben gegaan. (motion verb → zijn)",
+        "Zij heeft gekocht. (kopen → gekocht; hebben verb)",
+        "Because 'komen' (to come) is a motion/displacement verb — these take 'zijn' in the perfect."
+      ]
+    },
+    {
+      "id": 21,
+      "week": 11,
+      "title": "Prepositions",
+      "topics": ["Common prepositions", "Location vs direction", "Fixed preposition phrases"],
+      "vocabulary": {
+        "in": "in / inside",
+        "op": "on / at (surface, floor, island)",
+        "aan": "on (wall, river, sea)",
+        "bij": "at / near / with",
+        "voor": "in front of / for / before",
+        "achter": "behind",
+        "naast": "next to",
+        "tussen": "between",
+        "boven": "above",
+        "onder": "under / below",
+        "door": "through / by (agent)",
+        "langs": "along / past",
+        "om": "around / at (time)",
+        "tot": "until / to",
+        "vanaf": "from (point in time/place)",
+        "tegenover": "opposite"
+      },
+      "grammar": {
+        "point": "Op vs aan vs in for locations",
+        "explanation": "'In' = enclosed space (in de kamer, in Amsterdam). 'Op' = surface or floor level (op tafel, op de derde verdieping, also: op school/werk). 'Aan' = attached to or bordering (aan de muur=on the wall, aan zee=by the sea, aan de beurt=it's your turn).",
+        "examples": ["Het boek ligt op tafel. (The book is on the table.)", "Zij woont aan de kust. (She lives on the coast.)", "Ik zit in de auto. (I am sitting in the car.)", "De foto hangt aan de muur. (The photo hangs on the wall.)"]
+      },
+      "dialogue": {
+        "title": "Waar is het? (Where is it?)",
+        "lines": [
+          {"speaker": "A", "dutch": "Waar is mijn sleutel?", "english": "Where is my key?"},
+          {"speaker": "B", "dutch": "Ligt hij niet op tafel?", "english": "Isn't it on the table?"},
+          {"speaker": "A", "dutch": "Nee, ik heb overal gekeken — onder de stoel, achter de bank...", "english": "No, I have looked everywhere — under the chair, behind the sofa..."},
+          {"speaker": "B", "dutch": "Oh! Die zit in jouw jas, naast de deur!", "english": "Oh! It is in your jacket, next to the door!"}
+        ]
+      },
+      "exercises": [
+        "Fill in: De lamp hangt ___ het plafond. (above the ceiling)",
+        "Translate: 'The cat is sitting between the chair and the sofa'",
+        "Which preposition: 'He works ___ school' (op/in/aan)?"
+      ],
+      "exercise_answers": [
+        "aan (hangs connected to the ceiling: aan het plafond)",
+        "De kat zit tussen de stoel en de bank.",
+        "op — 'Hij werkt op school.' (op is used for work/school settings)"
+      ]
+    },
+    {
+      "id": 22,
+      "week": 11,
+      "title": "Dutch Word Order (V2 Rule)",
+      "topics": ["V2 rule", "Subordinate clauses", "Verb at end in subclause"],
+      "vocabulary": {
+        "omdat": "because (subordinating)",
+        "dat": "that (subordinating)",
+        "als": "if / when (subordinating)",
+        "maar": "but (coordinating)",
+        "want": "because (coordinating)",
+        "en": "and (coordinating)",
+        "of": "or (coordinating)",
+        "wanneer": "when (subordinating)",
+        "hoewel": "although",
+        "terwijl": "while",
+        "zodat": "so that",
+        "toch": "yet / still / though (adverb)"
+      },
+      "grammar": {
+        "point": "V2 rule + verb-final in subordinate clauses",
+        "explanation": "Main clause: VERB is always in 2nd position (V2). If you start with an adverb/time expression, subject comes after the verb: 'Morgen ga ik naar Amsterdam.' Subordinate clauses (omdat, dat, als, wanneer...): verb goes to THE END. 'Ik weet dat hij morgen naar Amsterdam gaat.'",
+        "examples": ["Ik ga morgen naar Amsterdam. (normal order)", "Morgen ga ik naar Amsterdam. (time-first → inversion)", "Ik weet dat hij ziek is. (dat-clause: 'is' goes to end)", "Zij werkt niet omdat zij moe is. (omdat-clause: 'is' at end)"]
+      },
+      "dialogue": {
+        "title": "Plannen maken (Making plans)",
+        "lines": [
+          {"speaker": "A", "dutch": "Ga jij morgen mee naar het concert?", "english": "Are you coming to the concert tomorrow?"},
+          {"speaker": "B", "dutch": "Ik weet niet zeker of ik kan, omdat ik misschien moet werken.", "english": "I am not sure if I can, because I might have to work."},
+          {"speaker": "A", "dutch": "Dat is jammer! Toch hoop ik dat je komt.", "english": "That is a pity! Still, I hope you come."},
+          {"speaker": "B", "dutch": "Als ik vrij ben, kom ik zeker!", "english": "If I am free, I will definitely come!"}
+        ]
+      },
+      "exercises": [
+        "Rewrite with time-first: 'Ik ga gisteren naar het park' → start with 'Gisteren...'",
+        "Fill in correct order: 'Ik denk dat hij ... (morgen, werkt, niet)'",
+        "Translate: 'She stays home because she is sick'"
+      ],
+      "exercise_answers": [
+        "Gisteren ging ik naar het park.",
+        "Ik denk dat hij morgen niet werkt. (verb goes to end in dat-clause)",
+        "Zij blijft thuis omdat zij ziek is."
+      ]
+    },
+    {
+      "id": 23,
+      "week": 12,
+      "title": "Common Phrases, Idioms & Dutch Culture",
+      "topics": ["Everyday Dutch expressions", "Dutch idioms", "Cultural notes"],
+      "vocabulary": {
+        "Doe maar gewoon": "Just act normal (famous Dutch saying)",
+        "Gezellig": "cozy/convivial (untranslatable Dutch feeling)",
+        "Lekker": "nice/tasty/pleasant (used for everything!)",
+        "Hoe dan ook": "anyway / in any case",
+        "Zeg het maar": "Go ahead / tell me (lit: just say it)",
+        "Dat komt goed": "That will be fine",
+        "Geen probleem": "No problem",
+        "Dat snap ik": "I understand that",
+        "Echt waar?": "Really? Is that true?",
+        "Wat leuk!": "How nice!",
+        "Jammer!": "What a pity!",
+        "Dat weet ik niet": "I don't know that",
+        "Ik begrijp het niet": "I don't understand",
+        "Kunt u dat herhalen?": "Can you repeat that?",
+        "Spreekt u Engels?": "Do you speak English?"
+      },
+      "grammar": {
+        "point": "Diminutives (-je) — the Dutch superpower",
+        "explanation": "Dutch uses diminutives constantly for affection, smallness, or informality. Add -je (-tje/-pje/-etje) to almost any noun. All diminutives take 'het'. Dutch people use them far more than any other Germanic language.",
+        "examples": ["kopje (little cup → cup of coffee)", "biertje (little beer → a beer)", "momentje (little moment → just a moment)", "huisje (little house → cottage)", "meisje (girl — always diminutive)", "Doe maar een bakje. (Just give me a cup [of coffee].)"]
+      },
+      "dialogue": {
+        "title": "Een gezellige avond (A cozy evening)",
+        "lines": [
+          {"speaker": "A", "dutch": "Wat een gezellige avond! Wil jij nog een bakje koffie?", "english": "What a cozy evening! Would you like another cup of coffee?"},
+          {"speaker": "B", "dutch": "Ja graag, lekker! Hoe dan ook, ik moet straks naar huis.", "english": "Yes please, lovely! Anyway, I have to go home later."},
+          {"speaker": "A", "dutch": "Echt waar? Dat is jammer. Doe maar gewoon, hoor.", "english": "Really? What a pity. Just be yourself, you know."},
+          {"speaker": "B", "dutch": "Dat snap ik! Maar het was echt heel gezellig.", "english": "I understand! But it was really very cozy."}
+        ]
+      },
+      "exercises": [
+        "Make diminutives of: huis, boek, kat, man",
+        "What does 'gezellig' mean? Can you translate it?",
+        "Use 'lekker' in two different contexts (not about food)"
+      ],
+      "exercise_answers": [
+        "huisje, boekje, katje, mannetje",
+        "Gezellig = cozy, warm, convivial, pleasant social atmosphere. There is no perfect English translation — it is a uniquely Dutch feeling.",
+        "Open answer — e.g., 'Ik slaap lekker.' (I sleep well.) / 'Lekker warm buiten!' (Nicely warm outside!)"
+      ]
+    },
+    {
+      "id": 24,
+      "week": 12,
+      "title": "Full A1 Conversation Practice",
+      "topics": ["All A1 topics integrated", "Real-world roleplay", "Next steps to A2/B1"],
+      "vocabulary": {
+        "Review": "All vocabulary from lessons 1-23",
+        "vlot": "fluent / smooth",
+        "oefenen": "to practice",
+        "herhalen": "to repeat / to review",
+        "verbeteren": "to improve",
+        "een taal leren": "to learn a language",
+        "volhouden": "to keep going / to persevere",
+        "Goed gedaan!": "Well done!",
+        "Ik heb veel geleerd.": "I have learned a lot.",
+        "Ik ga verder leren.": "I will continue learning.",
+        "Veel succes!": "Good luck!",
+        "Tot de volgende keer!": "Until next time!"
+      },
+      "grammar": {
+        "point": "Putting it all together: A1 checklist",
+        "explanation": "By completing this course you should be able to: introduce yourself, talk about daily routines, shop and order food, ask for directions, talk about the past, and understand the V2 word order rule. Next steps: work on listening (Nederlandse podcasts), reading (simple Dutch texts), and move toward A2 with more complex grammar (future tense, reflexives, modal combinations).",
+        "examples": ["Ik heet [naam], ik kom uit [land] en ik woon in [stad].", "Ik heb [X] geleerd in deze cursus.", "Mijn volgende doel is [A2/gesprekken voeren/boeken lezen]."]
+      },
+      "dialogue": {
+        "title": "Grote conversatieoefening (Big conversation practice)",
+        "lines": [
+          {"speaker": "A", "dutch": "Hallo! Vertel eens — wie ben jij en wat doe je?", "english": "Hello! Tell me — who are you and what do you do?"},
+          {"speaker": "B", "dutch": "Ik heet Ata, ik kom uit Iran en ik woon nu in Nederland. Ik leer Nederlands omdat ik hier wil werken.", "english": "My name is Ata, I come from Iran and I live in the Netherlands now. I am learning Dutch because I want to work here."},
+          {"speaker": "A", "dutch": "Geweldig! Hoe lang leer je al Nederlands?", "english": "Amazing! How long have you been learning Dutch?"},
+          {"speaker": "B", "dutch": "Ik leer nu twaalf weken. Het is soms moeilijk, maar ik vind het ook heel leuk en gezellig!", "english": "I have been learning for twelve weeks now. It is sometimes difficult, but I also find it very nice and fun!"}
+        ]
+      },
+      "exercises": [
+        "Introduce yourself fully in Dutch (name, origin, city, job/study, why you learn Dutch)",
+        "Describe what you did last weekend (past tense, 3 sentences)",
+        "Write a plan: what will you do to keep improving your Dutch?"
+      ],
+      "exercise_answers": [
+        "Open answer — practice makes perfect! Aim for 4-5 sentences.",
+        "Open answer — use past tense: ging, at, werkte, had, was, deed, etc.",
+        "Open answer — e.g., Dutch podcasts, language exchange, reading Dutch news, watching Dutch TV shows."
+      ]
+    }
+  ]
+}
